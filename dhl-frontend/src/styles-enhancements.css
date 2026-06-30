@@ -1,0 +1,269 @@
+/* Subtle enhancement layer for the enterprise DHL UI */
+
+@keyframes cardFloat {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shimmer {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+}
+
+/* ============================================
+   CARD & PANEL ENHANCEMENTS
+   ============================================ */
+
+.page-hero,
+.detail-card,
+.incident-section,
+.incident-history {
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+.page-hero:hover,
+.detail-card:hover,
+.incident-section:hover,
+.incident-history:hover {
+    box-shadow: var(--shadow-lg) !important;
+    transform: translateY(-2px);
+}
+
+.login-card {
+    animation: cardFloat 0.6s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.button,
+.login-btn,
+.submit-btn,
+.back-btn {
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.01em !important;
+}
+
+.button--primary,
+.login-btn,
+.submit-btn {
+    box-shadow: 0 10px 22px rgba(255, 204, 0, 0.22) !important;
+}
+
+.button--primary:hover,
+.login-btn:hover,
+.submit-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 14px 28px rgba(255, 204, 0, 0.28) !important;
+}
+
+.button--primary:active,
+.login-btn:active,
+.submit-btn:active {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 18px rgba(255, 204, 0, 0.22) !important;
+}
+
+.button--secondary,
+.back-btn {
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease !important;
+}
+
+.button--secondary:hover,
+.back-btn:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: var(--shadow) !important;
+}
+
+/* ============================================
+   INPUT & FORM ENHANCEMENTS
+   ============================================ */
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+textarea,
+select,
+.input,
+.textarea,
+.select,
+.incident-title-input,
+.incident-file-input,
+.incident-textarea,
+.input-group input {
+    transition: box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease !important;
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.03) !important;
+}
+
+input[type="text"]:hover,
+input[type="password"]:hover,
+input[type="email"]:hover,
+input[type="number"]:hover,
+textarea:hover,
+select:hover,
+.input:hover,
+.textarea:hover,
+.select:hover,
+.incident-title-input:hover,
+.incident-file-input:hover,
+.incident-textarea:hover,
+.login-card input:hover,
+.input-group input:hover {
+    border-color: #d40511 !important;
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.03), 0 3px 10px rgba(255, 204, 0, 0.12) !important;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+textarea:focus,
+select:focus,
+.input:focus,
+.textarea:focus,
+.select:focus,
+.incident-title-input:focus,
+.incident-file-input:focus,
+.incident-textarea:focus,
+.login-card input:focus,
+.input-group input:focus {
+    outline: none !important;
+    border-color: #d40511 !important;
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.03), 0 0 0 4px rgba(255, 204, 0, 0.18) !important;
+}
+
+/* ============================================
+   BADGE ENHANCEMENTS
+   ============================================ */
+
+.badge,
+.eyebrow {
+    transition: transform 0.18s ease, box-shadow 0.18s ease !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+.badge:hover,
+.eyebrow:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--shadow) !important;
+}
+
+/* ============================================
+   TIMELINE ENHANCEMENTS
+   ============================================ */
+
+.incident-timeline__dot {
+    transition: transform 0.18s ease, box-shadow 0.18s ease !important;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.96), 0 6px 16px rgba(212, 5, 17, 0.16) !important;
+}
+
+.incident-timeline__item:hover .incident-timeline__dot {
+    transform: scale(1.12) !important;
+    box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.96), 0 8px 18px rgba(212, 5, 17, 0.22) !important;
+}
+
+.incident-timeline__item {
+    transition: transform 0.18s ease !important;
+}
+
+.incident-timeline__item:hover {
+    transform: translateX(3px) !important;
+}
+
+/* ============================================
+   PREVIEW ENHANCEMENTS
+   ============================================ */
+
+.incident-preview-image {
+    transition: transform 0.18s ease, box-shadow 0.18s ease !important;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1) !important;
+}
+
+.incident-preview-image:hover {
+    transform: scale(1.01) !important;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14) !important;
+}
+
+.incident-preview-shell {
+    transition: box-shadow 0.18s ease, border-color 0.18s ease !important;
+}
+
+.incident-preview-shell:hover {
+    box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.03), 0 6px 16px rgba(212, 5, 17, 0.08) !important;
+}
+
+/* ============================================
+   TEXT & HEADING ENHANCEMENTS
+   ============================================ */
+
+.page-title,
+.incident-title,
+h1, h2, h3 {
+    transition: color 0.18s ease !important;
+}
+
+.incident-section__heading {
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+    padding-bottom: 14px;
+}
+
+.incident-section__heading h2 {
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.12em !important;
+}
+
+/* ============================================
+   ERROR & SUCCESS STATES
+   ============================================ */
+
+.error-badge,
+.detail-state--error {
+    animation: slideDown 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* ============================================
+   UPLOAD AREA ENHANCEMENTS
+   ============================================ */
+
+.file-drop-area,
+.incident-upload-state {
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease !important;
+}
+
+.file-drop-area:hover,
+.incident-upload-state:hover {
+    transform: translateY(-1px) !important;
+    border-color: #d40511 !important;
+}
+
+/* ============================================
+   RESPONSIVE ANIMATIONS
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

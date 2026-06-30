@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="60" viewBox="0 0 120 60">
+  <!-- DHL Logo Background -->
+  <rect width="120" height="60" fill="none"/>
+  
+  <!-- D - Yellow Rectangle -->
+  <rect x="8" y="12" width="10" height="36" fill="#ffcc00"/>
+  <path d="M 18 12 Q 30 12 30 30 Q 30 48 18 48 L 18 12" fill="#ffcc00"/>
+  
+  <!-- H - Yellow Rectangle -->
+  <rect x="38" y="12" width="10" height="36" fill="#ffcc00"/>
+  <rect x="48" y="12" width="10" height="36" fill="#ffcc00"/>
+  <rect x="38" y="28" width="20" height="8" fill="#ffcc00"/>
+  
+  <!-- L - Yellow Rectangle -->
+  <rect x="68" y="12" width="10" height="36" fill="#ffcc00"/>
+  <rect x="68" y="40" width="18" height="8" fill="#ffcc00"/>
+  
+  <!-- Red accent line -->
+  <line x1="8" y1="52" x2="94" y2="52" stroke="#d40511" stroke-width="3" stroke-linecap="round"/>
+</svg>
