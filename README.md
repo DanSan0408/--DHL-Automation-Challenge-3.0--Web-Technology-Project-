@@ -11,6 +11,17 @@
 
 ---
 
+## 🌟 Key Features
+
+- **🤖 Automated Data Ingestion (RPA):** Integrated UiPath bot automatically scans external channels (like Google Drive or Email) and securely pushes unstructured incident data to the centralized API.
+- **💻 Manual Operations Console:** A secure, intuitive React-based dashboard for Customer Support staff to manually draft, edit, and review incident reports.
+- **📊 Workflow & Audit Trails:** Strict state transitions (`Draft` → `Reviewed` → `Published`) with comprehensive history logs tracking exactly *who* modified the status and *when*.
+- **📁 Robust File Management:** Handles various evidence attachments (`.txt`, `.pdf`, `.png`, `.jpg`, `.docx`) natively inside the browser, equipped with file-duplication checks.
+- **🔍 Advanced Search & Filtering:** Instantly filter high-volume records by status, tag, date range, creator, and keyword text search across the database.
+- **✨ Corporate UI:** Clean, responsive, and professional design styled with Tailwind CSS, matching enterprise aesthetics and workflows.
+
+---
+
 ## 🚀 Tech Stack
 
 ### Frontend
