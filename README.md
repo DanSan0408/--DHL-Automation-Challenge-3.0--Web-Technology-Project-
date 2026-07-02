@@ -120,22 +120,13 @@ To run the bot:
 
 ---
 
-## 📸 Screenshots
-
-*(Replace these placeholders with actual screenshots of your application)*
-
-| Dashboard View | Incident Detail Viewer |
-| :---: | :---: |
-| <img src="https://via.placeholder.com/600x350.png?text=Dashboard+Screenshot" alt="Dashboard" width="100%"> | <img src="https://via.placeholder.com/600x350.png?text=Incident+Detail+Screenshot" alt="Viewer" width="100%"> |
-
----
 
 ## 🧑‍💻 About Me
 
 Hi! I'm an aspiring Software Engineer/Developer currently seeking internship opportunities. I built this project to demonstrate my full-stack capabilities, system design thinking, and ability to integrate modern web technologies with RPA tools. 
 
-- 💼 **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/danial-ihsan-mohd-nadhir-66635b3a8/)
-- 🐙 **GitHub:** [Your GitHub Profile](https://github.com/DanSan0408e)
+- 💼 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/danial-ihsan-mohd-nadhir-66635b3a8/)
+- 🐙 **GitHub:** [GitHub Profile](https://github.com/DanSan0408e)
 - ✉️ **Email:** san.dan0408@gmail.com
 
 If you're a recruiter or hiring manager, I'd love to connect!
